@@ -19,11 +19,11 @@ Model infrastructure usually grows by adding layers: a runtime, a framework, a s
 - The Mini-GPT trainer as a teaching artefact: a complete training loop small enough to read end to end.
 - Maintainability of a pure-assembly codebase, and where the later hypervisor and eBPF phases fit beside the inference core.
 
-### Version française — section Ovia
+### Version française: section Ovia
 
 Ce dépôt est un fork de [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm), conservé dans la collection Ovia Inc à des fins d'évaluation. Modifications par Ovia Inc : cet en-tête, ajouté en décembre 2026 dans le cadre du passage hebdomadaire des forks issus du courriel digest. Le code et le contenu en amont sont par ailleurs inchangés par rapport au point de fork. Tout le crédit du projet revient aux auteurs et contributeurs en amont; la licence est MIT, telle qu'enregistrée dans le dépôt en amont. Nous évaluons l'inférence Qwen3-0.6B en assembleur pur, le système bootable bare-metal et l'entraîneur Mini-GPT, sur l'étagère infrastructure de modèles, aux côtés des forks llama.cpp, vLLM, Ollama et AirLLM de la collection.
 
-### Versión en español — sección Ovia
+### Versión en español: sección Ovia
 
 Este repositorio es un fork de [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm), conservado en la colección de Ovia Inc con fines de evaluación. Modificaciones de Ovia Inc: este encabezado, añadido en diciembre de 2026 como parte del pase semanal de forks del correo digest. El código y el contenido originales permanecen por lo demás sin cambios desde el punto de fork. Todo el crédito del proyecto corresponde a los autores y colaboradores originales; la licencia es MIT, según consta en el repositorio original. Evaluamos la inferencia de Qwen3-0.6B en ensamblador puro, el sistema bare-metal arrancable y el entrenador Mini-GPT, en el estante de infraestructura de modelos, junto a los forks de llama.cpp, vLLM, Ollama y AirLLM de la colección.
 
